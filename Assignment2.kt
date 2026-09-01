@@ -1,14 +1,12 @@
+package com.kotlin.lib
+
 fun convert(names : Array<String?>){
 
     //TODO
-    //convert the name in array into uppercase -
+    //com.kotlin.lib.convert the name in array into uppercase -
     //use explicitly null check , safe call operator , elvis operator ,
     //assertion operator
-
-
-    fun convert(names: Array<String?>) {
-
-        for (name in names) {
+    for (name in names) {
 
             // 1. Explicit null check
             if (name != null) {
@@ -27,7 +25,6 @@ fun convert(names : Array<String?>){
                 println("UNKNOWN")
             }
         }
-    }
 
 }
 
