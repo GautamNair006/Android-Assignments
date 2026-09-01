@@ -1,12 +1,13 @@
 package com.kotlin.lib
 
 // TODO - add exception handling
-fun getNumber(data: String): Int {
-    return try {
+fun getNumber(data: String) {
+    try {
         data.toInt()
+        println("Valid number: $data")
     } catch (e: NumberFormatException) {
         println("Invalid number format: $data")
-        0
+
     }
 }
 
